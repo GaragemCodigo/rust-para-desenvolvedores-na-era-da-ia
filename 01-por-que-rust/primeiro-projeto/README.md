@@ -10,6 +10,14 @@ O que a aula cobre aqui:
 
 ## Rodar
 
+Com Docker (o ambiente do curso, sem instalar Rust):
+
+```bash
+docker run --rm -v "$PWD":/app -w /app rust:1-slim cargo run -- Alice
+```
+
+Ou com Rust instalado na máquina:
+
 ```bash
 cargo run -- Alice
 ```

@@ -15,9 +15,20 @@ Repositório público da **Garagem do Código** com o código produzido **aula a
 
 ## Rodando tudo
 
+O ambiente do curso é um container: nada de instalar Rust na sua máquina.
+
 ```bash
-cargo test --workspace   # roda os testes de todos os módulos
+docker run --rm -v "$PWD":/app -w /app rust:1-slim cargo test --workspace
 ```
+
+Se quiser um terminal dentro do container pra brincar:
+
+```bash
+docker run --rm -it -v "$PWD":/app -w /app rust:1-slim bash
+```
+
+Quando não precisar mais, `docker rmi rust:1-slim` remove tudo — sem resíduo no sistema.
+Se você já tem Rust instalado, `cargo test --workspace` roda igual.
 
 Cada pasta tem seu próprio `README.md` explicando a qual aula o código corresponde e o que ela cobre.
 
