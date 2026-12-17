@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "01-por-que-rust/primeiro-projeto",
     "02-entendendo-rust/fundamentos",
+    "03-memoria-ownership/ownership",
 ]
 
 # Módulos 3–6 entram aqui conforme as aulas são publicadas.

@@ -8,7 +8,7 @@ Repositório público da **Garagem do Código** com o código produzido **aula a
 |---|---|
 | 1. Por que Rust na Era da IA? | [`01-por-que-rust/primeiro-projeto`](01-por-que-rust/primeiro-projeto) — aula "Conhecendo o ambiente e criando nosso primeiro projeto" |
 | 2. Entendendo Rust sem reaprender programação | [`02-entendendo-rust/fundamentos`](02-entendendo-rust/fundamentos) — aulas de Tipos/Structs/Enums e Traits/Generics/Erros |
-| 3. Memória, Ownership e o grande diferencial | _entra com as aulas do módulo_ |
+| 3. Memória, Ownership e o grande diferencial | [`03-memoria-ownership/ownership`](03-memoria-ownership/ownership) — aula de Ownership: move, borrow, clone, Rc e Arc |
 | 4. Arquitetura e ecossistema (Axum, persistência) | _entra com as aulas do módulo_ |
 | 5. Concorrência, async e performance | _entra com as aulas do módulo_ |
 | 6. Desenvolvendo e migrando com IA | _entra com as aulas do módulo_ |
